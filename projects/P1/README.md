@@ -53,8 +53,8 @@ The improved model performed better than the baseline on the validation set.
 
 | Metric | Baseline CNN | Improved CNN |
 |---|---:|---:|
-| Validation Loss | 0.6114 | **0.4695** |
-| Validation Accuracy | 83.89% | **84.92%** |
+| Validation Loss | 0.7410 | **0.4695** |
+| Validation Accuracy | 81.33% | **84.92%** |
 | Epochs | 20 | 18 |
 
 The improved model was selected for the final test evaluation.
